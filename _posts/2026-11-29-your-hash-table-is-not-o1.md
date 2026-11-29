@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='J79U3Jk-rLE' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Every competitive programmer has written this line at some point:
 
