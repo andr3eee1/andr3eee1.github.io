@@ -5,7 +5,7 @@ icon: fas fa-user
 order: 2
 ---
 
-Hey! I'm Andrei Mihai Pană, a 16-year-old high school student and developer studying at the National College of Computer Science "Tudor Vianu" in Bucharest, Romania.
+Hey! I'm Andrei Mihai Pană, a 17-year-old high school student and developer studying at the National College of Computer Science "Tudor Vianu" in Bucharest, Romania.
 
 I spend most of my time deep in systems programming, low-level optimization, and machine learning architectures. My primary tools are C, C++, and Python, and I run Arch Linux as my daily driver.
 
