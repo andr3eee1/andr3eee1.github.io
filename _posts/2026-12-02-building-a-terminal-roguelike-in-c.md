@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='cubWe_EZH4k' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 My homelab box has no monitor, no desktop environment and no GPU worth mentioning. The only way I talk to it is SSH. One evening, while staring at a `htop` window over SSH, I wondered whether I could build an actual game that runs in that same terminal. I didn't want a web view, SDL or any engine. Just C, a terminal and `ncurses`.
 
