@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='yNo0hM7RjMk' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Every device in my house asks somebody a question before it does anything on the internet. The TV, the phones, the printer, my Arch laptop, the cheap smart plug I keep forgetting exists. Each one starts with "what is the IP of this name?" Until recently, all of those questions went straight to my ISP's resolver, and I had no idea what they were.
 
