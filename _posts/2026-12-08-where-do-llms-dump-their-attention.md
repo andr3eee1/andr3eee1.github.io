@@ -14,6 +14,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='nMSAc1byajA' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 While working on QuantOptima I kept hitting the same wall: **outliers**. A few values in a tensor would be hundreds of times bigger than everything around them. The quantization scale would stretch to fit them, and the rest of the numbers would get rounded into mush. In my CNN those outliers were in the weights, where at least they stay put. Then I started reading about quantizing *activations* in transformers, and the papers kept describing something stranger. In the residual stream, a few specific channels on a few specific tokens light up with values far bigger than anything else in the model.
 
