@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='sSmybJ9Ate4' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 When I write stress-test generators for competitive programming problems, I need random permutations all the time. You generate a random array, run the brute force and the "smart" solution on it, and compare the outputs. The first time I wrote a shuffle for one of these generators, I typed it from memory in about ten seconds:
 
