@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='gHYu1rCiZUw' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Every C programmer eventually meets this bug: the program crashes once in twenty runs. You attach GDB and it runs fine. You add a `printf` and the crash disappears, because the extra I/O changed the timing. When it does finally segfault, the backtrace points at a line that is completely innocent. That line only *read* a corrupted pointer. Something else, much earlier and in a different thread, *wrote* the garbage.
 
