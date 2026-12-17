@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='laIBg3v3rQo' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Anyone who has practiced greedy problems knows this moment. You read the statement, an idea shows up almost immediately, you code it in ten minutes, it passes all three samples, you submit, and the verdict comes back: **Wrong Answer on test 7**.
 
