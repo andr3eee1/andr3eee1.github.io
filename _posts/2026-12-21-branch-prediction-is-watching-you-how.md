@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='3CGr9NOqtVA' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 I had a loop that summed every byte of an array that was at least 128. One `if`, one `+=`, nothing else. I ran it twice on the same 16 million bytes. The only change between runs was that I called `qsort` on the array first. The sorted run was several times faster, even though it did exactly the same additions, the same comparisons and the same memory reads.
 
