@@ -14,6 +14,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='l86Mp7hWTDw' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 I type `git commit` almost on autopilot, but for a long time I couldn't answer a simple question: what is a branch, physically, on my disk? I knew the commands. I also knew the ritual where something goes wrong, I paste three commands from the internet, and I hope that my homework still exists afterwards.
 
