@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='_fzmkJwQvRo' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Take a Linux box with UFW enabled, start a container with a published port, then tell the firewall to block that port:
 
