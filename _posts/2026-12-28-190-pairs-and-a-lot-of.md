@@ -14,6 +14,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='DfuREOIUDKo' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Picture a habit tracker with 20 habits in it. Every evening you tick some boxes: ran, read, slept eight hours, no phone in bed. After a few weeks you have a nice grid of ones and zeros, and the obvious question is: **which of these habits go together?** Do I read more on the days I run, or does it just feel that way?
 
