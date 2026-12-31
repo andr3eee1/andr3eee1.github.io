@@ -15,6 +15,14 @@ tags:
 math: true
 ---
 
+<!-- autoblogger:video -->
+> **Prefer watching?** Here is a short video explainer of this topic.
+{: .prompt-tip }
+
+{% include embed/youtube.html id='fHN8nM_ZNkA' %}
+
+<!-- /autoblogger:video -->
+
 {% raw %}
 Ask a language model how many times the letter "r" appears in "strawberry" and there's a decent chance you've seen one confidently answer 2. The correct answer is 3. The same model can explain segment trees to you, so what is going on?
 
